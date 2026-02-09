@@ -1,0 +1,12 @@
+# Critical: Don't publish 'tests' or 'example' to npm
+tests/
+example/
+src/
+*.ts
+!*.d.ts
+tsconfig.json
+tsup.config.ts
+.github/
+*.log
+.env
+.DS_Store
